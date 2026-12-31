@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Tutorials note
 
-## Getting Started
+link: https://www.youtube.com/watch?v=tI_Nt32_4wM
+timeline: 4:06:35 -> explore page
 
-First, run the development server:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+🚀 Master Next.js 16 by shipping 7+ production-ready apps here: https://dub.sh/nextjscourse
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Hey! In this 6-hour long Next.js crash course, you'll learn Next.js 16 alongside building a Full stack App from scratch called iBuiltThis that is a community platform for creators to showcase their apps, AI tools, SaaS products, and creative projects.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+🤝 Need Help or want to connect with others just like you? Join the community: https://dub.sh/anky-discord
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Thanks to Clerk for sponsoring this video!
 
-## Learn More
+🛠️ Core Technologies:
 
-To learn more about Next.js, take a look at the following resources:
+🚀 Next.js 16 App Router for:
+- server-side rendering,
+- routing, and
+- API endpoints with Server Components
+⚛️ React 19 for building interactive user interfaces with reusable components
+🔑 Clerk for secure authentication with Passkeys, Github, and Google Sign-in
+🎨 ShadcN UI for accessible, customizable React components
+💾 NeonDB (PostgreSQL) for serverless database storage of products and user data
+🗄️ Drizzle ORM for type-safe database queries and migrations
+📜 TypeScript for static typing and enhanced development experience
+💅 TailwindCSS 4 for utility-first, responsive styling
+✅ Zod for schema validation and form handling
+🎯 React Hook Form for efficient form management
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+💫 Application Features:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+📝 Product submission with validation and moderation
+🎨 Beautiful, interactive product cards and layouts
+🔒 Secure file handling and processing
+🔐 Protected routes and API endpoints
+👨‍💼 Admin panel for product management and moderation
+📊 Featured products and recently launched sections
+📱 Responsive design for mobile and desktop
+🔄 Real-time updates and path revalidation
+🚀 Production-ready deployment
+🔔 Toast notifications for submission status, updates, and error handling
+📈 Performance optimizations
+🔍 SEO-friendly product pages
+🗳️ Voting system for community engagement
+🏷️ Tag-based product categorization
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+=========================
+BONUS
+- Performance optimizations for Nextjs (https://www.youtube.com/watch?v=BhZvaDVlWTk)
+* Bundle analyzer
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* 'use client' virus:
+Make sure use cleint directive is used as far down the component tree as possible in the leaf node.
+Extract that interactivity on its own leaf node.
+For example a page has cards which in turn have like buttons (which are client component).
+The button must be extracted to its own client component.
+
+* Fix waterfall:
+Data waterfall is when fetching multiple piece of data on the same page at once.
+It means on page load all data is also loading at the same time.
+
+* use "use cache" directive to avoid double fetching
+
+* Loading (spinner) trap:
+Do not insert loading state directly in a page. Instead create a loading.tsx file next to that page component.
+
+* Image optimization:
+Leverage size prop of next Image component. Example
+<Image
+    src
+    alt
+    className
+    sizes="(max-width: 768px) 100vw 50vw
+    width={600}
+    height={400}
+/>
+
+* Server component used to fetch data
+* Server actions used to mutate data: edit, delete, create...
